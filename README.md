@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on Data Analytics & AI Projects<br><br>👯 I’m looking to collaborate on Data Analysis, Visualization, and Open-Source Projects<br><br>🤝 I’m looking for help with Data Engineering and Cloud Technologies<br><br>🌱 I’m currently learning Python, SQL, Power BI, Data Engineering, and DSA<br><br>💬 Ask me about Python, SQL, Data Analytics, Power BI, and GitHub<br><br>⚡ Fun fact: I enjoy turning raw data into meaningful insights and learning something new every day.
+#  About Me:
+I’m currently working on Data Analytics & AI Projects<br><br>👯 I’m looking to collaborate on Data Analysis, Visualization, and Open-Source Projects<br><br>🤝 I’m looking for help with Data Engineering and Cloud Technologies<br><br>🌱 I’m currently learning Python, SQL, Power BI, Data Engineering, and DSA<br><br>💬 Ask me about Python, SQL, Data Analytics, Power BI, and GitHub<br><br>⚡ Fun fact: I enjoy turning raw data into meaningful insights and learning something new every day.
 
 
 ## 🌐 Socials:
